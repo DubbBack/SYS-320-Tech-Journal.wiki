@@ -16,12 +16,13 @@ B) Event logs will be obtained for the last 14 days
 ![Screenshot 2025-01-29 142133](https://github.com/user-attachments/assets/a80d3ee7-0515-4b0e-a9ca-79f2bd6276d3)
 
 3) (Research how to do this) Use System Security Principle SecurityIdentifier to translate the user id to username. Do this on the user property. The result should look like this:
-![Screenshot 2025-01-29 112104](https://github.com/user-attachments/assets/e1b9565c-1a88-49b4-9590-613d5ec3f90e)
+![Screenshot 2025-01-29 142339](https://github.com/user-attachments/assets/22515a04-4486-4e2b-8a64-de1221b0395a)
 
 4) Turn your script into a function such that:
 A) it will take 1 input variable and return the table of results.
 B) The input is the number of days for which you will obtain the logs.
 C) Call your function with the parameter and print the results on the screen
+![Screenshot 2025-01-29 142527](https://github.com/user-attachments/assets/719fff57-92b8-4022-b502-7f59bf7c7047)
 
 
 5) Create another function to obtain computer start and shut-down times. The returned object will have the same properties as your first function. Time, Id, Event, User
