@@ -22,7 +22,7 @@ B) Event logs will be obtained for the last 14 days
 A) it will take 1 input variable and return the table of results.
 B) The input is the number of days for which you will obtain the logs.
 C) Call your function with the parameter and print the results on the screen
-![Screenshot 2025-01-29 145132](https://github.com/user-attachments/assets/a8003141-8ebb-4439-9c3b-87d85b68c524)
+
 
 
 5) Create another function to obtain computer start and shut-down times. The returned object will have the same properties as your first function. Time, Id, Event, User
@@ -31,7 +31,7 @@ Note: The EventId you can use for shut-downs is 6006. Find the EventId for start
 2. Id: EventId (Not InstanceId) obtained originally from event logs
 3. Event: Assign a custom string value based on EventId
 4. User: You can use the constant value: "System" 
-
+![Screenshot 2025-01-29 145132](https://github.com/user-attachments/assets/a8003141-8ebb-4439-9c3b-87d85b68c524)
 
 6) Create another script file and use dot notation to call functions from your first script file. 
 P.S. In the example below, two different functions were used to obtain shut-downs and starts. You can use a single function or two functions based on your choice.
