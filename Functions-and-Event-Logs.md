@@ -22,8 +22,7 @@ B) Event logs will be obtained for the last 14 days
 A) it will take 1 input variable and return the table of results.
 B) The input is the number of days for which you will obtain the logs.
 C) Call your function with the parameter and print the results on the screen
-
-
+![Screenshot 2025-01-29 145325](https://github.com/user-attachments/assets/fb656171-aabb-40ce-916b-941a767a5bb1)
 
 5) Create another function to obtain computer start and shut-down times. The returned object will have the same properties as your first function. Time, Id, Event, User
 Note: The EventId you can use for shut-downs is 6006. Find the EventId for start yourself. 
