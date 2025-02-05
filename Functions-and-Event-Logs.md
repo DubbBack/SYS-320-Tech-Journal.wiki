@@ -34,6 +34,7 @@ Note: The EventId you can use for shut-downs is 6006. Find the EventId for start
 
 6) Create another script file and use dot notation to call functions from your first script file. 
 P.S. In the example below, two different functions were used to obtain shut-downs and starts. You can use a single function or two functions based on your choice.
+![Screenshot 2025-02-05 140215](https://github.com/user-attachments/assets/26c357a5-538c-42d1-8648-4555714fe8ad)
 
 Instructions:
 1- Upload your final script files to GitHub and share the link. 
