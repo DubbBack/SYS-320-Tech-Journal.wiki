@@ -15,5 +15,9 @@ Deliverables 2-8: Screenshot of each item (with code and part of results my scre
 7.)  
 ![image](https://github.com/user-attachments/assets/6158283a-7110-4986-9561-3b992451c02a)  
 8.)    
+![image](https://github.com/user-attachments/assets/71b68101-cb8d-480d-81a3-828105e25763)  
+9.) The Function  
+![image](https://github.com/user-attachments/assets/48691f00-fed9-41d0-a9f8-21eed7fd6cac)  
+![image](https://github.com/user-attachments/assets/7452c0c7-a52c-4bc9-87cd-509b0e2e4aa4)  
 
 Deliverable 9: Submit your code for the scripts defined above to GitHub and share the link.
