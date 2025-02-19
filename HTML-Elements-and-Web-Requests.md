@@ -14,3 +14,6 @@ Deliverables: Run and obtain the results from 9 - 13. Share screenshots that inc
 
 13. Print innerText of every div element that has the class as “div-1”  
 ![image](https://github.com/user-attachments/assets/cb5f2892-0146-4a66-9240-1f3b590b287c)
+
+My scripts are here  
+https://github.com/DubbBack/SYS-320-Tech-Journal/tree/main/week5
