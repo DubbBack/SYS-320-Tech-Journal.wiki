@@ -17,3 +17,4 @@ iv) Group all the instructors by the number of classes they are teaching, sort b
 Deliverables:
 1) Share screenshots of both the script and the results for i, ii, iii, and iv
 2) Upload your script files to GitHub and share the link
+https://github.com/DubbBack/SYS-320-Tech-Journal/tree/main/week5 
