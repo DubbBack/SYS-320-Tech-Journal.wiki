@@ -13,4 +13,5 @@ Deliverable-2: Fix this problem and submit a screenshot of the contents of the c
 
 Deliverable-3: Complete the TODO items in assignment1.bash and submit your code to GitHub. Share your link.
 ![image](https://github.com/user-attachments/assets/e7533b19-c18e-4b00-9598-def51ec8e37d)
+https://github.com/DubbBack/SYS-320-Tech-Journal/tree/main/week14
 
