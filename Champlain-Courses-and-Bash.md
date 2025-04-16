@@ -12,3 +12,5 @@ Deliverable-2: Fix this problem and submit a screenshot of the contents of the c
 ![image](https://github.com/user-attachments/assets/9c354601-32b0-4810-9684-b658682d0c59)
 
 Deliverable-3: Complete the TODO items in assignment1.bash and submit your code to GitHub. Share your link.
+![image](https://github.com/user-attachments/assets/e7533b19-c18e-4b00-9598-def51ec8e37d)
+
